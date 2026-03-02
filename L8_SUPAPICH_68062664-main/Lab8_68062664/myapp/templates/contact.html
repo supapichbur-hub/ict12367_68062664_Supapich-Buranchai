@@ -1,0 +1,126 @@
+{% extends 'base.html' %}
+
+{% block title %}ติดต่อ — ICT12367{% endblock %}
+
+{% block extra_css %}
+<style>
+    .page-header {
+        text-align: center;
+        padding: 3rem 0 2rem;
+    }
+
+    .page-icon {
+        width: 80px;
+        height: 80px;
+        background: linear-gradient(135deg, #e94560, #c2185b);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        margin: 0 auto 1.2rem;
+        box-shadow: 0 0 35px rgba(233, 69, 96, 0.35);
+    }
+
+    .page-header h1 {
+        font-weight: 700;
+        font-size: 2rem;
+    }
+
+    .page-header p {
+        color: rgba(255, 255, 255, 0.55);
+    }
+
+    .contact-card {
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 16px;
+        padding: 2rem;
+        text-align: center;
+        transition: all 0.3s ease;
+        margin-bottom: 1rem;
+    }
+
+    .contact-card:hover {
+        background: rgba(255, 255, 255, 0.09);
+        border-color: rgba(233, 69, 96, 0.3);
+        transform: translateY(-3px);
+    }
+
+    .contact-card i {
+        font-size: 2rem;
+        color: #e94560;
+        margin-bottom: 0.8rem;
+        display: block;
+    }
+
+    .contact-card h6 {
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.3rem;
+    }
+
+    .contact-card p {
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin: 0;
+        color: #fff;
+    }
+
+    .back-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        color: rgba(255, 255, 255, 0.6);
+        text-decoration: none;
+        font-size: 0.9rem;
+        margin-bottom: 1.5rem;
+        transition: color 0.2s;
+    }
+
+    .back-btn:hover {
+        color: #e94560;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<a href="/" class="back-btn"><i class="bi bi-arrow-left"></i> กลับหน้าแรก</a>
+
+<div class="page-header">
+    <div class="page-icon"><i class="bi bi-telephone-fill text-white"></i></div>
+    <h1>ติดต่อ</h1>
+    <p>Contact Information</p>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="contact-card">
+                    <i class="bi bi-person-badge-fill"></i>
+                    <h6>รหัสนักศึกษา</h6>
+                    <p>68062664</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="contact-card">
+                    <i class="bi bi-person-fill"></i>
+                    <h6>ชื่อ-นามสกุล</h6>
+                    <p>ศุภาพิชญ์ บุหรั่นฉาย</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="contact-card">
+                    <i class="bi bi-mortarboard-fill"></i>
+                    <h6>วิชา</h6>
+                    <p>ICT12367</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
