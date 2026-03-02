@@ -1,0 +1,114 @@
+{% extends 'base.html' %}
+
+{% block title %}หน้าแรก — ICT12367{% endblock %}
+
+{% block extra_css %}
+<style>
+    .hero-section {
+        text-align: center;
+        padding: 5rem 1rem 3rem;
+    }
+
+    .hero-icon {
+        width: 90px;
+        height: 90px;
+        background: linear-gradient(135deg, #e94560, #c2185b);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.2rem;
+        margin: 0 auto 1.5rem;
+        box-shadow: 0 0 40px rgba(233, 69, 96, 0.4);
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        line-height: 1.3;
+    }
+
+    .hero-title span {
+        color: #e94560;
+    }
+
+    .hero-sub {
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 1.1rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .card-nav {
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 16px;
+        padding: 1.8rem 1.2rem;
+        text-align: center;
+        text-decoration: none;
+        color: #fff;
+        transition: all 0.3s ease;
+        display: block;
+    }
+
+    .card-nav:hover {
+        background: rgba(233, 69, 96, 0.15);
+        border-color: rgba(233, 69, 96, 0.4);
+        transform: translateY(-4px);
+        box-shadow: 0 12px 30px rgba(233, 69, 96, 0.2);
+        color: #fff;
+    }
+
+    .card-nav i {
+        font-size: 2rem;
+        color: #e94560;
+        margin-bottom: 0.7rem;
+        display: block;
+    }
+
+    .card-nav .nav-label {
+        font-weight: 600;
+        font-size: 1rem;
+    }
+
+    .card-nav .nav-desc {
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 0.85rem;
+        margin-top: 0.3rem;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <div class="hero-icon">
+        <i class="bi bi-globe2 text-white"></i>
+    </div>
+    <h1 class="hero-title">ยินดีต้อนรับสู่<br><span>เว็บไซต์วิชา ICT12367</span></h1>
+    <p class="hero-sub">ระบบบริหารจัดการข้อมูลพนักงาน &mdash; สร้างด้วย Django Framework</p>
+
+    <div class="row g-3 justify-content-center mt-2">
+        <div class="col-6 col-md-3">
+            <a href="/about" class="card-nav">
+                <i class="bi bi-info-circle-fill"></i>
+                <div class="nav-label">เกี่ยวกับเรา</div>
+                <div class="nav-desc">About Us</div>
+            </a>
+        </div>
+        <div class="col-6 col-md-3">
+            <a href="/form/" class="card-nav">
+                <i class="bi bi-person-badge-fill"></i>
+                <div class="nav-label">บันทึกข้อมูล</div>
+                <div class="nav-desc">Employee Form</div>
+            </a>
+        </div>
+        <div class="col-6 col-md-3">
+            <a href="/contact" class="card-nav">
+                <i class="bi bi-telephone-fill"></i>
+                <div class="nav-label">ติดต่อ</div>
+                <div class="nav-desc">Contact</div>
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}
